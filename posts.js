@@ -1,8 +1,8 @@
 // CARA MENAMBAH POSTINGAN:
-// 1. Salin contoh objek di bawah (mulai dari {title sampai url}).
-// 2. Tempel di dalam kurung siku window.RULL_POSTS=[ ... ].
+// 1. Salin contoh objek di bawah (mulai dari { sampai }).
+// 2. Tempel di dalam kurung siku window.RULL_POSTS = [ ... ].
 // 3. Pisahkan setiap objek dengan koma.
-// 4. Isi title, category, date, description, cover, dan url.
+// 4. Isi title, category, date, description, cover, dan url (serta video jika ada video YouTube).
 // 5. Simpan lalu upload/commit posts.js ke GitHub.
 //
 // Kategori yang valid: "Game Review", "Mod & Download", "Tutorial".
