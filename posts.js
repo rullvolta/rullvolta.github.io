@@ -11,6 +11,14 @@
 
 window.RULL_POSTS = [
   {
+    title: "Mod Background V2 — Naruto Storm 4",
+    category: "Mod & Download",
+    date: "6 Desember 2026",
+    description: "Mod Background V2 untuk Naruto Storm 4 Android. Cek catatan versi dan kompatibilitas file sebelum download.",
+    cover: "MOD BG V2",
+    url: "https://sfl.gl/xVVI"
+  },
+  {
     title: "Video Review Terbaru Rull Volta",
     category: "Game Review",
     date: "6 Desember 2026",
