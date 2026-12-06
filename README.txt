@@ -29,3 +29,11 @@ CATATAN
 - FPS Test sudah digabung ke Game Review. Masukkan hasil FPS, suhu, setting grafik, dan gameplay dalam satu postingan review.
 - Untuk link download, gunakan URL langsung yang memang bisa diakses pembaca.
 - Website GitHub Pages bersifat statis. Posting dilakukan dengan mengedit posts.js dan commit ke GitHub; belum ada panel admin/login bawaan.
+
+
+UPDATE V3:
+- Video review YouTube pertama sudah ditambahkan ke kategori Game Review.
+- Video dapat diputar langsung dari kartu postingan dan tetap memiliki tautan Buka.
+- Layout kartu dan beberapa ukuran desktop/mobile dirapikan.
+
+Untuk mengganti judul/deskripsi video, edit posts.js. Properti video berisi ID video YouTube, bukan seluruh URL.

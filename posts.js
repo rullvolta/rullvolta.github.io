@@ -10,13 +10,13 @@
 // Untuk link download, pastikan deskripsi mencantumkan versi dan catatan file.
 
 window.RULL_POSTS = [
-  // HAPUS tanda komentar pada contoh di bawah dan ganti isinya saat siap posting:
-  // {
-  //   title: "Naruto Storm 4 di Helio G99: Hasil Tes FPS",
-  //   category: "Game Review",
-  //   date: "6 Desember 2026",
-  //   description: "Tes performa, setting grafik, FPS rata-rata, dan suhu perangkat.",
-  //   cover: "NARUTO STORM 4",
-  //   url: "https://contoh-link-artikel-atau-download.com"
-  // }
+  {
+    title: "Video Review Terbaru Rull Volta",
+    category: "Game Review",
+    date: "6 Desember 2026",
+    description: "Video review terbaru dari channel Rull Volta. Tonton videonya langsung di halaman ini.",
+    cover: "VIDEO REVIEW",
+    url: "https://youtu.be/HEkiMm3xV-8",
+    video: "HEkiMm3xV-8"
+  }
 ];
